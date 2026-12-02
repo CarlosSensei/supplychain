@@ -1,0 +1,1161 @@
+{
+  "suppliers": [
+    {
+      "id": "sup-001",
+      "name": "Shanghai Electronics Ltd",
+      "country": "China",
+      "city": "Shanghai",
+      "latitude": 31.2304,
+      "longitude": 121.4737,
+      "category": "Electronics",
+      "riskScore": 74,
+      "esgScore": 68,
+      "annualSpend": 1200000,
+      "status": "active"
+    },
+    {
+      "id": "sup-002",
+      "name": "Shenzhen Components Co",
+      "country": "China",
+      "city": "Shenzhen",
+      "latitude": 22.5431,
+      "longitude": 114.0579,
+      "category": "Electronic Components",
+      "riskScore": 82,
+      "esgScore": 61,
+      "annualSpend": 1450000,
+      "status": "active"
+    },
+    {
+      "id": "sup-003",
+      "name": "Seoul Semiconductor Corp",
+      "country": "South Korea",
+      "city": "Seoul",
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "category": "Semiconductors",
+      "riskScore": 44,
+      "esgScore": 79,
+      "annualSpend": 1850000,
+      "status": "active"
+    },
+    {
+      "id": "sup-004",
+      "name": "Tokyo Precision Industries",
+      "country": "Japan",
+      "city": "Tokyo",
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "category": "Precision Manufacturing",
+      "riskScore": 28,
+      "esgScore": 91,
+      "annualSpend": 2100000,
+      "status": "active"
+    },
+    {
+      "id": "sup-005",
+      "name": "Taipei Circuits Ltd",
+      "country": "Taiwan",
+      "city": "Taipei",
+      "latitude": 25.033,
+      "longitude": 121.5654,
+      "category": "PCB Manufacturing",
+      "riskScore": 36,
+      "esgScore": 83,
+      "annualSpend": 980000,
+      "status": "active"
+    },
+    {
+      "id": "sup-006",
+      "name": "Bangalore Tech Manufacturing",
+      "country": "India",
+      "city": "Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "category": "Industrial Electronics",
+      "riskScore": 61,
+      "esgScore": 66,
+      "annualSpend": 1350000,
+      "status": "active"
+    },
+    {
+      "id": "sup-007",
+      "name": "Munich Components GmbH",
+      "country": "Germany",
+      "city": "Munich",
+      "latitude": 48.1351,
+      "longitude": 11.582,
+      "category": "Industrial Components",
+      "riskScore": 23,
+      "esgScore": 91,
+      "annualSpend": 850000,
+      "status": "active"
+    },
+    {
+      "id": "sup-008",
+      "name": "Milan Industrial Systems",
+      "country": "Italy",
+      "city": "Milan",
+      "latitude": 45.4642,
+      "longitude": 9.19,
+      "category": "Machinery",
+      "riskScore": 32,
+      "esgScore": 84,
+      "annualSpend": 750000,
+      "status": "active"
+    },
+    {
+      "id": "sup-009",
+      "name": "Rotterdam Logistics Manufacturing",
+      "country": "Netherlands",
+      "city": "Rotterdam",
+      "latitude": 51.9244,
+      "longitude": 4.4777,
+      "category": "Logistics Equipment",
+      "riskScore": 41,
+      "esgScore": 86,
+      "annualSpend": 630000,
+      "status": "active"
+    },
+    {
+      "id": "sup-010",
+      "name": "Prague Electronics Assembly",
+      "country": "Czech Republic",
+      "city": "Prague",
+      "latitude": 50.0755,
+      "longitude": 14.4378,
+      "category": "Electronics Assembly",
+      "riskScore": 46,
+      "esgScore": 78,
+      "annualSpend": 720000,
+      "status": "active"
+    },
+    {
+      "id": "sup-011",
+      "name": "Stockholm Green Materials",
+      "country": "Sweden",
+      "city": "Stockholm",
+      "latitude": 59.3293,
+      "longitude": 18.0686,
+      "category": "Sustainable Materials",
+      "riskScore": 18,
+      "esgScore": 96,
+      "annualSpend": 680000,
+      "status": "active"
+    },
+    {
+      "id": "sup-012",
+      "name": "Warsaw Industrial Parts",
+      "country": "Poland",
+      "city": "Warsaw",
+      "latitude": 52.2297,
+      "longitude": 21.0122,
+      "category": "Industrial Parts",
+      "riskScore": 52,
+      "esgScore": 71,
+      "annualSpend": 790000,
+      "status": "active"
+    },
+    {
+      "id": "sup-013",
+      "name": "Texas Semiconductor Inc",
+      "country": "United States",
+      "city": "Austin",
+      "latitude": 30.2672,
+      "longitude": -97.7431,
+      "category": "Semiconductors",
+      "riskScore": 49,
+      "esgScore": 73,
+      "annualSpend": 2000000,
+      "status": "active"
+    },
+    {
+      "id": "sup-014",
+      "name": "Mexico Industrial Parts",
+      "country": "Mexico",
+      "city": "Monterrey",
+      "latitude": 25.6866,
+      "longitude": -100.3161,
+      "category": "Industrial Parts",
+      "riskScore": 66,
+      "esgScore": 59,
+      "annualSpend": 930000,
+      "status": "active"
+    },
+    {
+      "id": "sup-015",
+      "name": "Toronto Advanced Materials",
+      "country": "Canada",
+      "city": "Toronto",
+      "latitude": 43.6532,
+      "longitude": -79.3832,
+      "category": "Advanced Materials",
+      "riskScore": 27,
+      "esgScore": 88,
+      "annualSpend": 840000,
+      "status": "active"
+    },
+    {
+      "id": "sup-016",
+      "name": "São Paulo Manufacturing Group",
+      "country": "Brazil",
+      "city": "São Paulo",
+      "latitude": -23.5505,
+      "longitude": -46.6333,
+      "category": "Industrial Manufacturing",
+      "riskScore": 63,
+      "esgScore": 58,
+      "annualSpend": 1120000,
+      "status": "active"
+    },
+    {
+      "id": "sup-017",
+      "name": "Casablanca Metal Works",
+      "country": "Morocco",
+      "city": "Casablanca",
+      "latitude": 33.5731,
+      "longitude": -7.5898,
+      "category": "Metal Processing",
+      "riskScore": 58,
+      "esgScore": 67,
+      "annualSpend": 620000,
+      "status": "active"
+    },
+    {
+      "id": "sup-018",
+      "name": "Cairo Raw Materials",
+      "country": "Egypt",
+      "city": "Cairo",
+      "latitude": 30.0444,
+      "longitude": 31.2357,
+      "category": "Raw Materials",
+      "riskScore": 81,
+      "esgScore": 48,
+      "annualSpend": 1400000,
+      "status": "at-risk"
+    },
+    {
+      "id": "sup-019",
+      "name": "Dubai Trade Components",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "latitude": 25.2048,
+      "longitude": 55.2708,
+      "category": "Trade Components",
+      "riskScore": 39,
+      "esgScore": 76,
+      "annualSpend": 970000,
+      "status": "active"
+    },
+    {
+      "id": "sup-020",
+      "name": "Johannesburg Mining Supply",
+      "country": "South Africa",
+      "city": "Johannesburg",
+      "latitude": -26.2041,
+      "longitude": 28.0473,
+      "category": "Mining Equipment",
+      "riskScore": 76,
+      "esgScore": 53,
+      "annualSpend": 1280000,
+      "status": "at-risk"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "wh-001",
+      "name": "Barcelona Central Warehouse",
+      "type": "warehouse",
+      "country": "Spain",
+      "city": "Barcelona",
+      "latitude": 41.3874,
+      "longitude": 2.1686,
+      "capacity": 15000,
+      "utilization": 60
+    },
+    {
+      "id": "wh-002",
+      "name": "Madrid Distribution Hub",
+      "type": "warehouse",
+      "country": "Spain",
+      "city": "Madrid",
+      "latitude": 40.4168,
+      "longitude": -3.7038,
+      "capacity": 18000,
+      "utilization": 72
+    },
+    {
+      "id": "wh-003",
+      "name": "Paris Logistics Center",
+      "type": "warehouse",
+      "country": "France",
+      "city": "Paris",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "capacity": 22000,
+      "utilization": 68
+    },
+    {
+      "id": "wh-004",
+      "name": "Frankfurt Warehouse",
+      "type": "warehouse",
+      "country": "Germany",
+      "city": "Frankfurt",
+      "latitude": 50.1109,
+      "longitude": 8.6821,
+      "capacity": 25000,
+      "utilization": 81
+    },
+    {
+      "id": "wh-005",
+      "name": "Milan Distribution Center",
+      "type": "warehouse",
+      "country": "Italy",
+      "city": "Milan",
+      "latitude": 45.4642,
+      "longitude": 9.19,
+      "capacity": 16000,
+      "utilization": 55
+    },
+    {
+      "id": "wh-006",
+      "name": "London Fulfillment Center",
+      "type": "warehouse",
+      "country": "United Kingdom",
+      "city": "London",
+      "latitude": 51.5072,
+      "longitude": -0.1276,
+      "capacity": 30000,
+      "utilization": 83
+    },
+    {
+      "id": "wh-007",
+      "name": "Chicago Distribution Hub",
+      "type": "warehouse",
+      "country": "United States",
+      "city": "Chicago",
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "capacity": 35000,
+      "utilization": 78
+    },
+    {
+      "id": "wh-008",
+      "name": "Toronto Warehouse",
+      "type": "warehouse",
+      "country": "Canada",
+      "city": "Toronto",
+      "latitude": 43.6532,
+      "longitude": -79.3832,
+      "capacity": 21000,
+      "utilization": 62
+    },
+    {
+      "id": "wh-009",
+      "name": "Singapore Logistics Hub",
+      "type": "warehouse",
+      "country": "Singapore",
+      "city": "Singapore",
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "capacity": 28000,
+      "utilization": 88
+    },
+    {
+      "id": "wh-010",
+      "name": "Dubai Central Warehouse",
+      "type": "warehouse",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "latitude": 25.2048,
+      "longitude": 55.2708,
+      "capacity": 26000,
+      "utilization": 74
+    },
+    {
+      "id": "port-001",
+      "name": "Port of Valencia",
+      "type": "port",
+      "country": "Spain",
+      "city": "Valencia",
+      "latitude": 39.4699,
+      "longitude": -0.3763,
+      "capacity": 100000,
+      "utilization": 75
+    },
+    {
+      "id": "port-002",
+      "name": "Port of Barcelona",
+      "type": "port",
+      "country": "Spain",
+      "city": "Barcelona",
+      "latitude": 41.3523,
+      "longitude": 2.1585,
+      "capacity": 95000,
+      "utilization": 71
+    },
+    {
+      "id": "port-003",
+      "name": "Port of Rotterdam",
+      "type": "port",
+      "country": "Netherlands",
+      "city": "Rotterdam",
+      "latitude": 51.9244,
+      "longitude": 4.4777,
+      "capacity": 250000,
+      "utilization": 87
+    },
+    {
+      "id": "port-004",
+      "name": "Port of Hamburg",
+      "type": "port",
+      "country": "Germany",
+      "city": "Hamburg",
+      "latitude": 53.5511,
+      "longitude": 9.9937,
+      "capacity": 180000,
+      "utilization": 82
+    },
+    {
+      "id": "port-005",
+      "name": "Port of Singapore",
+      "type": "port",
+      "country": "Singapore",
+      "city": "Singapore",
+      "latitude": 1.2644,
+      "longitude": 103.8405,
+      "capacity": 320000,
+      "utilization": 91
+    },
+    {
+      "id": "port-006",
+      "name": "Port of Shanghai",
+      "type": "port",
+      "country": "China",
+      "city": "Shanghai",
+      "latitude": 31.2304,
+      "longitude": 121.4737,
+      "capacity": 350000,
+      "utilization": 94
+    },
+    {
+      "id": "port-007",
+      "name": "Port of Los Angeles",
+      "type": "port",
+      "country": "United States",
+      "city": "Los Angeles",
+      "latitude": 33.7405,
+      "longitude": -118.2775,
+      "capacity": 280000,
+      "utilization": 86
+    },
+    {
+      "id": "port-008",
+      "name": "Port of Dubai",
+      "type": "port",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "latitude": 25.0657,
+      "longitude": 55.1713,
+      "capacity": 220000,
+      "utilization": 79
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-001",
+      "sourceId": "sup-001",
+      "destinationId": "port-006",
+      "transportType": "road",
+      "distanceKm": 35,
+      "durationHours": 1,
+      "annualCost": 120000,
+      "co2Tons": 8,
+      "active": true
+    },
+    {
+      "id": "route-002",
+      "sourceId": "sup-002",
+      "destinationId": "port-006",
+      "transportType": "road",
+      "distanceKm": 120,
+      "durationHours": 3,
+      "annualCost": 180000,
+      "co2Tons": 12,
+      "active": true
+    },
+    {
+      "id": "route-003",
+      "sourceId": "sup-003",
+      "destinationId": "port-006",
+      "transportType": "sea",
+      "distanceKm": 900,
+      "durationHours": 36,
+      "annualCost": 210000,
+      "co2Tons": 18,
+      "active": true
+    },
+    {
+      "id": "route-004",
+      "sourceId": "sup-004",
+      "destinationId": "port-005",
+      "transportType": "sea",
+      "distanceKm": 5200,
+      "durationHours": 192,
+      "annualCost": 350000,
+      "co2Tons": 40,
+      "active": true
+    },
+    {
+      "id": "route-005",
+      "sourceId": "sup-005",
+      "destinationId": "port-005",
+      "transportType": "sea",
+      "distanceKm": 3200,
+      "durationHours": 110,
+      "annualCost": 280000,
+      "co2Tons": 28,
+      "active": true
+    },
+    {
+      "id": "route-006",
+      "sourceId": "sup-006",
+      "destinationId": "port-008",
+      "transportType": "road",
+      "distanceKm": 2700,
+      "durationHours": 72,
+      "annualCost": 310000,
+      "co2Tons": 45,
+      "active": true
+    },
+    {
+      "id": "route-007",
+      "sourceId": "sup-007",
+      "destinationId": "port-004",
+      "transportType": "road",
+      "distanceKm": 800,
+      "durationHours": 10,
+      "annualCost": 90000,
+      "co2Tons": 7,
+      "active": true
+    },
+    {
+      "id": "route-008",
+      "sourceId": "sup-008",
+      "destinationId": "port-002",
+      "transportType": "road",
+      "distanceKm": 980,
+      "durationHours": 14,
+      "annualCost": 85000,
+      "co2Tons": 8,
+      "active": true
+    },
+    {
+      "id": "route-009",
+      "sourceId": "sup-009",
+      "destinationId": "port-003",
+      "transportType": "road",
+      "distanceKm": 40,
+      "durationHours": 1,
+      "annualCost": 45000,
+      "co2Tons": 2,
+      "active": true
+    },
+    {
+      "id": "route-010",
+      "sourceId": "sup-010",
+      "destinationId": "port-004",
+      "transportType": "road",
+      "distanceKm": 700,
+      "durationHours": 9,
+      "annualCost": 75000,
+      "co2Tons": 6,
+      "active": true
+    },
+    {
+      "id": "route-011",
+      "sourceId": "sup-011",
+      "destinationId": "port-004",
+      "transportType": "sea",
+      "distanceKm": 900,
+      "durationHours": 40,
+      "annualCost": 110000,
+      "co2Tons": 9,
+      "active": true
+    },
+    {
+      "id": "route-012",
+      "sourceId": "sup-012",
+      "destinationId": "port-003",
+      "transportType": "road",
+      "distanceKm": 1150,
+      "durationHours": 15,
+      "annualCost": 95000,
+      "co2Tons": 10,
+      "active": true
+    },
+    {
+      "id": "route-013",
+      "sourceId": "sup-013",
+      "destinationId": "port-007",
+      "transportType": "road",
+      "distanceKm": 2200,
+      "durationHours": 26,
+      "annualCost": 280000,
+      "co2Tons": 35,
+      "active": true
+    },
+    {
+      "id": "route-014",
+      "sourceId": "sup-014",
+      "destinationId": "port-007",
+      "transportType": "road",
+      "distanceKm": 1450,
+      "durationHours": 20,
+      "annualCost": 170000,
+      "co2Tons": 20,
+      "active": true
+    },
+    {
+      "id": "route-015",
+      "sourceId": "sup-015",
+      "destinationId": "port-007",
+      "transportType": "road",
+      "distanceKm": 4000,
+      "durationHours": 45,
+      "annualCost": 260000,
+      "co2Tons": 32,
+      "active": true
+    },
+    {
+      "id": "route-016",
+      "sourceId": "sup-016",
+      "destinationId": "port-007",
+      "transportType": "sea",
+      "distanceKm": 9900,
+      "durationHours": 400,
+      "annualCost": 450000,
+      "co2Tons": 75,
+      "active": true
+    },
+    {
+      "id": "route-017",
+      "sourceId": "sup-017",
+      "destinationId": "port-001",
+      "transportType": "sea",
+      "distanceKm": 900,
+      "durationHours": 36,
+      "annualCost": 95000,
+      "co2Tons": 12,
+      "active": true
+    },
+    {
+      "id": "route-018",
+      "sourceId": "sup-018",
+      "destinationId": "port-008",
+      "transportType": "road",
+      "distanceKm": 2400,
+      "durationHours": 35,
+      "annualCost": 210000,
+      "co2Tons": 28,
+      "active": true
+    },
+    {
+      "id": "route-019",
+      "sourceId": "sup-019",
+      "destinationId": "port-008",
+      "transportType": "road",
+      "distanceKm": 30,
+      "durationHours": 1,
+      "annualCost": 40000,
+      "co2Tons": 2,
+      "active": true
+    },
+    {
+      "id": "route-020",
+      "sourceId": "sup-020",
+      "destinationId": "port-008",
+      "transportType": "sea",
+      "distanceKm": 6400,
+      "durationHours": 280,
+      "annualCost": 390000,
+      "co2Tons": 58,
+      "active": true
+    },
+    {
+      "id": "route-021",
+      "sourceId": "port-006",
+      "destinationId": "port-001",
+      "transportType": "sea",
+      "distanceKm": 10500,
+      "durationHours": 420,
+      "annualCost": 520000,
+      "co2Tons": 150,
+      "active": true
+    },
+    {
+      "id": "route-022",
+      "sourceId": "port-006",
+      "destinationId": "port-003",
+      "transportType": "sea",
+      "distanceKm": 9800,
+      "durationHours": 390,
+      "annualCost": 480000,
+      "co2Tons": 140,
+      "active": true
+    },
+    {
+      "id": "route-023",
+      "sourceId": "port-005",
+      "destinationId": "port-003",
+      "transportType": "sea",
+      "distanceKm": 10200,
+      "durationHours": 410,
+      "annualCost": 470000,
+      "co2Tons": 145,
+      "active": true
+    },
+    {
+      "id": "route-024",
+      "sourceId": "port-005",
+      "destinationId": "port-004",
+      "transportType": "sea",
+      "distanceKm": 9800,
+      "durationHours": 390,
+      "annualCost": 450000,
+      "co2Tons": 138,
+      "active": true
+    },
+    {
+      "id": "route-025",
+      "sourceId": "port-008",
+      "destinationId": "port-001",
+      "transportType": "sea",
+      "distanceKm": 6500,
+      "durationHours": 260,
+      "annualCost": 330000,
+      "co2Tons": 95,
+      "active": true
+    },
+    {
+      "id": "route-026",
+      "sourceId": "port-008",
+      "destinationId": "port-002",
+      "transportType": "sea",
+      "distanceKm": 6700,
+      "durationHours": 270,
+      "annualCost": 340000,
+      "co2Tons": 98,
+      "active": true
+    },
+    {
+      "id": "route-027",
+      "sourceId": "port-006",
+      "destinationId": "port-007",
+      "transportType": "sea",
+      "distanceKm": 10400,
+      "durationHours": 430,
+      "annualCost": 530000,
+      "co2Tons": 155,
+      "active": true
+    },
+    {
+      "id": "route-028",
+      "sourceId": "port-005",
+      "destinationId": "port-007",
+      "transportType": "sea",
+      "distanceKm": 9600,
+      "durationHours": 380,
+      "annualCost": 460000,
+      "co2Tons": 135,
+      "active": true
+    },
+    {
+      "id": "route-029",
+      "sourceId": "port-001",
+      "destinationId": "wh-001",
+      "transportType": "road",
+      "distanceKm": 350,
+      "durationHours": 5,
+      "annualCost": 35000,
+      "co2Tons": 18,
+      "active": true
+    },
+    {
+      "id": "route-030",
+      "sourceId": "port-001",
+      "destinationId": "wh-002",
+      "transportType": "road",
+      "distanceKm": 360,
+      "durationHours": 5,
+      "annualCost": 34000,
+      "co2Tons": 16,
+      "active": true
+    },
+    {
+      "id": "route-031",
+      "sourceId": "port-003",
+      "destinationId": "wh-004",
+      "transportType": "road",
+      "distanceKm": 470,
+      "durationHours": 6,
+      "annualCost": 45000,
+      "co2Tons": 15,
+      "active": true
+    },
+    {
+      "id": "route-032",
+      "sourceId": "port-003",
+      "destinationId": "wh-003",
+      "transportType": "road",
+      "distanceKm": 440,
+      "durationHours": 6,
+      "annualCost": 43000,
+      "co2Tons": 14,
+      "active": true
+    },
+    {
+      "id": "route-033",
+      "sourceId": "port-004",
+      "destinationId": "wh-004",
+      "transportType": "road",
+      "distanceKm": 120,
+      "durationHours": 2,
+      "annualCost": 18000,
+      "co2Tons": 4,
+      "active": true
+    },
+    {
+      "id": "route-034",
+      "sourceId": "port-007",
+      "destinationId": "wh-007",
+      "transportType": "road",
+      "distanceKm": 2800,
+      "durationHours": 30,
+      "annualCost": 160000,
+      "co2Tons": 45,
+      "active": true
+    },
+    {
+      "id": "route-035",
+      "sourceId": "port-008",
+      "destinationId": "wh-010",
+      "transportType": "road",
+      "distanceKm": 25,
+      "durationHours": 1,
+      "annualCost": 12000,
+      "co2Tons": 1,
+      "active": true
+    },
+    {
+      "id": "route-036",
+      "sourceId": "wh-001",
+      "destinationId": "wh-003",
+      "transportType": "road",
+      "distanceKm": 1030,
+      "durationHours": 12,
+      "annualCost": 65000,
+      "co2Tons": 20,
+      "active": true
+    },
+    {
+      "id": "route-037",
+      "sourceId": "wh-002",
+      "destinationId": "wh-005",
+      "transportType": "road",
+      "distanceKm": 1180,
+      "durationHours": 14,
+      "annualCost": 72000,
+      "co2Tons": 24,
+      "active": true
+    },
+    {
+      "id": "route-038",
+      "sourceId": "wh-004",
+      "destinationId": "wh-006",
+      "transportType": "road",
+      "distanceKm": 640,
+      "durationHours": 8,
+      "annualCost": 42000,
+      "co2Tons": 14,
+      "active": true
+    },
+    {
+      "id": "route-039",
+      "sourceId": "wh-007",
+      "destinationId": "wh-008",
+      "transportType": "road",
+      "distanceKm": 840,
+      "durationHours": 10,
+      "annualCost": 55000,
+      "co2Tons": 18,
+      "active": true
+    },
+    {
+      "id": "route-040",
+      "sourceId": "wh-009",
+      "destinationId": "wh-010",
+      "transportType": "air",
+      "distanceKm": 5850,
+      "durationHours": 8,
+      "annualCost": 220000,
+      "co2Tons": 65,
+      "active": true
+    }
+  ],
+  "risks": [
+    {
+      "supplierId": "sup-001",
+      "financial": 62,
+      "operational": 81,
+      "geopolitical": 77,
+      "esg": 54,
+      "overall": 74
+    },
+    {
+      "supplierId": "sup-002",
+      "financial": 78,
+      "operational": 85,
+      "geopolitical": 88,
+      "esg": 75,
+      "overall": 82
+    },
+    {
+      "supplierId": "sup-003",
+      "financial": 41,
+      "operational": 46,
+      "geopolitical": 42,
+      "esg": 50,
+      "overall": 44
+    },
+    {
+      "supplierId": "sup-004",
+      "financial": 25,
+      "operational": 30,
+      "geopolitical": 22,
+      "esg": 35,
+      "overall": 28
+    },
+    {
+      "supplierId": "sup-005",
+      "financial": 33,
+      "operational": 40,
+      "geopolitical": 38,
+      "esg": 28,
+      "overall": 36
+    },
+    {
+      "supplierId": "sup-006",
+      "financial": 58,
+      "operational": 69,
+      "geopolitical": 63,
+      "esg": 54,
+      "overall": 61
+    },
+    {
+      "supplierId": "sup-007",
+      "financial": 20,
+      "operational": 24,
+      "geopolitical": 19,
+      "esg": 27,
+      "overall": 23
+    },
+    {
+      "supplierId": "sup-008",
+      "financial": 29,
+      "operational": 35,
+      "geopolitical": 31,
+      "esg": 34,
+      "overall": 32
+    },
+    {
+      "supplierId": "sup-009",
+      "financial": 44,
+      "operational": 40,
+      "geopolitical": 38,
+      "esg": 42,
+      "overall": 41
+    },
+    {
+      "supplierId": "sup-010",
+      "financial": 49,
+      "operational": 47,
+      "geopolitical": 43,
+      "esg": 45,
+      "overall": 46
+    },
+    {
+      "supplierId": "sup-011",
+      "financial": 18,
+      "operational": 20,
+      "geopolitical": 16,
+      "esg": 22,
+      "overall": 18
+    },
+    {
+      "supplierId": "sup-012",
+      "financial": 55,
+      "operational": 52,
+      "geopolitical": 49,
+      "esg": 51,
+      "overall": 52
+    },
+    {
+      "supplierId": "sup-013",
+      "financial": 51,
+      "operational": 47,
+      "geopolitical": 48,
+      "esg": 50,
+      "overall": 49
+    },
+    {
+      "supplierId": "sup-014",
+      "financial": 64,
+      "operational": 70,
+      "geopolitical": 63,
+      "esg": 60,
+      "overall": 66
+    },
+    {
+      "supplierId": "sup-015",
+      "financial": 24,
+      "operational": 29,
+      "geopolitical": 26,
+      "esg": 30,
+      "overall": 27
+    },
+    {
+      "supplierId": "sup-016",
+      "financial": 65,
+      "operational": 67,
+      "geopolitical": 61,
+      "esg": 59,
+      "overall": 63
+    },
+    {
+      "supplierId": "sup-017",
+      "financial": 57,
+      "operational": 60,
+      "geopolitical": 55,
+      "esg": 52,
+      "overall": 58
+    },
+    {
+      "supplierId": "sup-018",
+      "financial": 84,
+      "operational": 79,
+      "geopolitical": 91,
+      "esg": 70,
+      "overall": 81
+    },
+    {
+      "supplierId": "sup-019",
+      "financial": 42,
+      "operational": 37,
+      "geopolitical": 35,
+      "esg": 44,
+      "overall": 39
+    },
+    {
+      "supplierId": "sup-020",
+      "financial": 79,
+      "operational": 81,
+      "geopolitical": 75,
+      "esg": 69,
+      "overall": 76
+    }
+  ],
+  "incidents": [
+    {
+      "id": "inc-001",
+      "title": "Shanghai Port Customs Delay",
+      "type": "customs-delay",
+      "severity": "high",
+      "affectedEntityId": "port-006",
+      "createdAt": "2026-01-05T10:00:00Z"
+    },
+    {
+      "id": "inc-002",
+      "title": "Rotterdam Dock Workers Strike",
+      "type": "strike",
+      "severity": "critical",
+      "affectedEntityId": "port-003",
+      "createdAt": "2026-01-12T08:30:00Z"
+    },
+    {
+      "id": "inc-003",
+      "title": "Flooding Around Valencia Logistics Corridor",
+      "type": "flood",
+      "severity": "high",
+      "affectedEntityId": "port-001",
+      "createdAt": "2026-01-18T14:20:00Z"
+    },
+    {
+      "id": "inc-004",
+      "title": "Cyberattack on Munich Components GmbH",
+      "type": "cyberattack",
+      "severity": "medium",
+      "affectedEntityId": "sup-007",
+      "createdAt": "2026-02-02T09:15:00Z"
+    },
+    {
+      "id": "inc-005",
+      "title": "Fire at Chicago Distribution Hub",
+      "type": "fire",
+      "severity": "critical",
+      "affectedEntityId": "wh-007",
+      "createdAt": "2026-02-14T18:40:00Z"
+    },
+    {
+      "id": "inc-006",
+      "title": "Singapore Port Congestion",
+      "type": "customs-delay",
+      "severity": "high",
+      "affectedEntityId": "port-005",
+      "createdAt": "2026-02-28T11:10:00Z"
+    },
+    {
+      "id": "inc-007",
+      "title": "Political Instability Affecting Cairo Supplier",
+      "type": "strike",
+      "severity": "critical",
+      "affectedEntityId": "sup-018",
+      "createdAt": "2026-03-10T07:30:00Z"
+    },
+    {
+      "id": "inc-008",
+      "title": "Raw Material Shortage in Johannesburg Operations",
+      "type": "customs-delay",
+      "severity": "high",
+      "affectedEntityId": "sup-020",
+      "createdAt": "2026-03-24T13:45:00Z"
+    },
+    {
+      "id": "inc-009",
+      "title": "Rail Network Disruption Near Frankfurt Warehouse",
+      "type": "strike",
+      "severity": "medium",
+      "affectedEntityId": "wh-004",
+      "createdAt": "2026-04-07T06:50:00Z"
+    },
+    {
+      "id": "inc-010",
+      "title": "Container Shortage at Los Angeles Port",
+      "type": "customs-delay",
+      "severity": "high",
+      "affectedEntityId": "port-007",
+      "createdAt": "2026-04-20T15:25:00Z"
+    }
+  ],
+  "dashboard": {
+    "totalSuppliers": 5,
+    "totalFacilities": 5,
+    "activeRoutes": 6,
+    "highRiskSuppliers": 1,
+    "openIncidents": 3,
+    "averageRiskScore": 49,
+    "averageEsgScore": 76,
+    "annualSpend": 5120000,
+    "totalCo2": 273
+  }
+}

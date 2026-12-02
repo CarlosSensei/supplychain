@@ -1,0 +1,82 @@
+[
+  {
+    "id": "inc-001",
+    "title": "Shanghai Port Customs Delay",
+    "type": "customs-delay",
+    "severity": "high",
+    "affectedEntityId": "port-006",
+    "createdAt": "2026-01-05T10:00:00Z"
+  },
+  {
+    "id": "inc-002",
+    "title": "Rotterdam Dock Workers Strike",
+    "type": "strike",
+    "severity": "critical",
+    "affectedEntityId": "port-003",
+    "createdAt": "2026-01-12T08:30:00Z"
+  },
+  {
+    "id": "inc-003",
+    "title": "Flooding Around Valencia Logistics Corridor",
+    "type": "flood",
+    "severity": "high",
+    "affectedEntityId": "port-001",
+    "createdAt": "2026-01-18T14:20:00Z"
+  },
+  {
+    "id": "inc-004",
+    "title": "Cyberattack on Munich Components GmbH",
+    "type": "cyberattack",
+    "severity": "medium",
+    "affectedEntityId": "sup-007",
+    "createdAt": "2026-02-02T09:15:00Z"
+  },
+  {
+    "id": "inc-005",
+    "title": "Fire at Chicago Distribution Hub",
+    "type": "fire",
+    "severity": "critical",
+    "affectedEntityId": "wh-007",
+    "createdAt": "2026-02-14T18:40:00Z"
+  },
+  {
+    "id": "inc-006",
+    "title": "Singapore Port Congestion",
+    "type": "customs-delay",
+    "severity": "high",
+    "affectedEntityId": "port-005",
+    "createdAt": "2026-02-28T11:10:00Z"
+  },
+  {
+    "id": "inc-007",
+    "title": "Political Instability Affecting Cairo Supplier",
+    "type": "strike",
+    "severity": "critical",
+    "affectedEntityId": "sup-018",
+    "createdAt": "2026-03-10T07:30:00Z"
+  },
+  {
+    "id": "inc-008",
+    "title": "Raw Material Shortage in Johannesburg Operations",
+    "type": "customs-delay",
+    "severity": "high",
+    "affectedEntityId": "sup-020",
+    "createdAt": "2026-03-24T13:45:00Z"
+  },
+  {
+    "id": "inc-009",
+    "title": "Rail Network Disruption Near Frankfurt Warehouse",
+    "type": "strike",
+    "severity": "medium",
+    "affectedEntityId": "wh-004",
+    "createdAt": "2026-04-07T06:50:00Z"
+  },
+  {
+    "id": "inc-010",
+    "title": "Container Shortage at Los Angeles Port",
+    "type": "customs-delay",
+    "severity": "high",
+    "affectedEntityId": "port-007",
+    "createdAt": "2026-04-20T15:25:00Z"
+  }
+]

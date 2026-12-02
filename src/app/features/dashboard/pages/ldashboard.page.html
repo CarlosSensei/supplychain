@@ -1,0 +1,30 @@
+<div class="card">
+
+  <h2>Network Overview</h2>
+
+  <p>
+    Suppliers:
+    {{ dashboardStore.totalSuppliers() }}
+  </p>
+
+  <p>
+    Facilities:
+    {{ dashboardStore.totalFacilities() }}
+  </p>
+
+  <p>
+    Routes:
+    {{ dashboardStore.totalRoutes() }}
+  </p>
+
+  <p>
+    Incidents:
+    {{ dashboardStore.totalIncidents() }}
+  </p>
+
+  <p>
+    Avg Risk:
+    {{ dashboardStore.averageRiskScore() }}
+  </p>
+
+</div>

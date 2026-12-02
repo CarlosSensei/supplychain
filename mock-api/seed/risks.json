@@ -1,0 +1,162 @@
+[
+  {
+    "supplierId": "sup-001",
+    "financial": 62,
+    "operational": 81,
+    "geopolitical": 77,
+    "esg": 54,
+    "overall": 74
+  },
+  {
+    "supplierId": "sup-002",
+    "financial": 78,
+    "operational": 85,
+    "geopolitical": 88,
+    "esg": 75,
+    "overall": 82
+  },
+  {
+    "supplierId": "sup-003",
+    "financial": 41,
+    "operational": 46,
+    "geopolitical": 42,
+    "esg": 50,
+    "overall": 44
+  },
+  {
+    "supplierId": "sup-004",
+    "financial": 25,
+    "operational": 30,
+    "geopolitical": 22,
+    "esg": 35,
+    "overall": 28
+  },
+  {
+    "supplierId": "sup-005",
+    "financial": 33,
+    "operational": 40,
+    "geopolitical": 38,
+    "esg": 28,
+    "overall": 36
+  },
+  {
+    "supplierId": "sup-006",
+    "financial": 58,
+    "operational": 69,
+    "geopolitical": 63,
+    "esg": 54,
+    "overall": 61
+  },
+  {
+    "supplierId": "sup-007",
+    "financial": 20,
+    "operational": 24,
+    "geopolitical": 19,
+    "esg": 27,
+    "overall": 23
+  },
+  {
+    "supplierId": "sup-008",
+    "financial": 29,
+    "operational": 35,
+    "geopolitical": 31,
+    "esg": 34,
+    "overall": 32
+  },
+  {
+    "supplierId": "sup-009",
+    "financial": 44,
+    "operational": 40,
+    "geopolitical": 38,
+    "esg": 42,
+    "overall": 41
+  },
+  {
+    "supplierId": "sup-010",
+    "financial": 49,
+    "operational": 47,
+    "geopolitical": 43,
+    "esg": 45,
+    "overall": 46
+  },
+  {
+    "supplierId": "sup-011",
+    "financial": 18,
+    "operational": 20,
+    "geopolitical": 16,
+    "esg": 22,
+    "overall": 18
+  },
+  {
+    "supplierId": "sup-012",
+    "financial": 55,
+    "operational": 52,
+    "geopolitical": 49,
+    "esg": 51,
+    "overall": 52
+  },
+  {
+    "supplierId": "sup-013",
+    "financial": 51,
+    "operational": 47,
+    "geopolitical": 48,
+    "esg": 50,
+    "overall": 49
+  },
+  {
+    "supplierId": "sup-014",
+    "financial": 64,
+    "operational": 70,
+    "geopolitical": 63,
+    "esg": 60,
+    "overall": 66
+  },
+  {
+    "supplierId": "sup-015",
+    "financial": 24,
+    "operational": 29,
+    "geopolitical": 26,
+    "esg": 30,
+    "overall": 27
+  },
+  {
+    "supplierId": "sup-016",
+    "financial": 65,
+    "operational": 67,
+    "geopolitical": 61,
+    "esg": 59,
+    "overall": 63
+  },
+  {
+    "supplierId": "sup-017",
+    "financial": 57,
+    "operational": 60,
+    "geopolitical": 55,
+    "esg": 52,
+    "overall": 58
+  },
+  {
+    "supplierId": "sup-018",
+    "financial": 84,
+    "operational": 79,
+    "geopolitical": 91,
+    "esg": 70,
+    "overall": 81
+  },
+  {
+    "supplierId": "sup-019",
+    "financial": 42,
+    "operational": 37,
+    "geopolitical": 35,
+    "esg": 44,
+    "overall": 39
+  },
+  {
+    "supplierId": "sup-020",
+    "financial": 79,
+    "operational": 81,
+    "geopolitical": 75,
+    "esg": 69,
+    "overall": 76
+  }
+]

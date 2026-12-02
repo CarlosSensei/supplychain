@@ -1,0 +1,23 @@
+.app-shell {
+  display: flex;
+  height: 100vh;
+
+  background: var(--bg-secondary);
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+
+  flex: 1;
+
+  overflow: hidden;
+}
+
+.page-wrapper {
+  flex: 1;
+
+  overflow: auto;
+
+  padding: 24px;
+}

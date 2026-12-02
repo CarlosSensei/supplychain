@@ -1,0 +1,96 @@
+:global(.maplibregl-popup-content) {
+
+  padding: 12px;
+
+  min-width: 220px;
+
+  font-size: 14px;
+
+  border-radius: 8px;
+}
+
+::ng-deep .maplibregl-popup-content {
+
+  min-width: 220px;
+
+  border-radius: 12px;
+
+  padding: 16px;
+}
+
+::ng-deep .maplibregl-popup-content h3 {
+
+  margin: 0 0 8px 0;
+}
+
+.world-map {
+
+  height: calc(100vh - 180px);
+
+  width: 100%;
+
+  border-radius: var(--radius-lg);
+
+  overflow: hidden;
+
+  border: 1px solid var(--border-color);
+}
+
+.marker {
+
+  width: 14px;
+  height: 14px;
+
+  border-radius: 50%;
+
+  border: 2px solid white;
+
+  cursor: pointer;
+}
+
+.marker.supplier {
+
+  background: #3b82f6;
+}
+
+.marker.warehouse {
+
+  background: #22c55e;
+}
+
+.marker.port {
+
+  background: #f59e0b;
+}
+
+.incident-marker {
+
+  width: 18px;
+  height: 18px;
+
+  border-radius: 50%;
+
+  border: 2px solid white;
+
+  cursor: pointer;
+}
+
+.incident-marker.low {
+
+  background: #fde047;
+}
+
+.incident-marker.medium {
+
+  background: #fb923c;
+}
+
+.incident-marker.high {
+
+  background: #ef4444;
+}
+
+.incident-marker.critical {
+
+  background: #7f1d1d;
+}

@@ -1,0 +1,201 @@
+[
+  {
+    "id": "wh-001",
+    "name": "Barcelona Central Warehouse",
+    "type": "warehouse",
+    "country": "Spain",
+    "city": "Barcelona",
+    "latitude": 41.3874,
+    "longitude": 2.1686,
+    "capacity": 15000,
+    "utilization": 60
+  },
+  {
+    "id": "wh-002",
+    "name": "Madrid Distribution Hub",
+    "type": "warehouse",
+    "country": "Spain",
+    "city": "Madrid",
+    "latitude": 40.4168,
+    "longitude": -3.7038,
+    "capacity": 18000,
+    "utilization": 72
+  },
+  {
+    "id": "wh-003",
+    "name": "Paris Logistics Center",
+    "type": "warehouse",
+    "country": "France",
+    "city": "Paris",
+    "latitude": 48.8566,
+    "longitude": 2.3522,
+    "capacity": 22000,
+    "utilization": 68
+  },
+  {
+    "id": "wh-004",
+    "name": "Frankfurt Warehouse",
+    "type": "warehouse",
+    "country": "Germany",
+    "city": "Frankfurt",
+    "latitude": 50.1109,
+    "longitude": 8.6821,
+    "capacity": 25000,
+    "utilization": 81
+  },
+  {
+    "id": "wh-005",
+    "name": "Milan Distribution Center",
+    "type": "warehouse",
+    "country": "Italy",
+    "city": "Milan",
+    "latitude": 45.4642,
+    "longitude": 9.1900,
+    "capacity": 16000,
+    "utilization": 55
+  },
+  {
+    "id": "wh-006",
+    "name": "London Fulfillment Center",
+    "type": "warehouse",
+    "country": "United Kingdom",
+    "city": "London",
+    "latitude": 51.5072,
+    "longitude": -0.1276,
+    "capacity": 30000,
+    "utilization": 83
+  },
+  {
+    "id": "wh-007",
+    "name": "Chicago Distribution Hub",
+    "type": "warehouse",
+    "country": "United States",
+    "city": "Chicago",
+    "latitude": 41.8781,
+    "longitude": -87.6298,
+    "capacity": 35000,
+    "utilization": 78
+  },
+  {
+    "id": "wh-008",
+    "name": "Toronto Warehouse",
+    "type": "warehouse",
+    "country": "Canada",
+    "city": "Toronto",
+    "latitude": 43.6532,
+    "longitude": -79.3832,
+    "capacity": 21000,
+    "utilization": 62
+  },
+  {
+    "id": "wh-009",
+    "name": "Singapore Logistics Hub",
+    "type": "warehouse",
+    "country": "Singapore",
+    "city": "Singapore",
+    "latitude": 1.3521,
+    "longitude": 103.8198,
+    "capacity": 28000,
+    "utilization": 88
+  },
+  {
+    "id": "wh-010",
+    "name": "Dubai Central Warehouse",
+    "type": "warehouse",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "latitude": 25.2048,
+    "longitude": 55.2708,
+    "capacity": 26000,
+    "utilization": 74
+  },
+
+  {
+    "id": "port-001",
+    "name": "Port of Valencia",
+    "type": "port",
+    "country": "Spain",
+    "city": "Valencia",
+    "latitude": 39.4699,
+    "longitude": -0.3763,
+    "capacity": 100000,
+    "utilization": 75
+  },
+  {
+    "id": "port-002",
+    "name": "Port of Barcelona",
+    "type": "port",
+    "country": "Spain",
+    "city": "Barcelona",
+    "latitude": 41.3523,
+    "longitude": 2.1585,
+    "capacity": 95000,
+    "utilization": 71
+  },
+  {
+    "id": "port-003",
+    "name": "Port of Rotterdam",
+    "type": "port",
+    "country": "Netherlands",
+    "city": "Rotterdam",
+    "latitude": 51.9244,
+    "longitude": 4.4777,
+    "capacity": 250000,
+    "utilization": 87
+  },
+  {
+    "id": "port-004",
+    "name": "Port of Hamburg",
+    "type": "port",
+    "country": "Germany",
+    "city": "Hamburg",
+    "latitude": 53.5511,
+    "longitude": 9.9937,
+    "capacity": 180000,
+    "utilization": 82
+  },
+  {
+    "id": "port-005",
+    "name": "Port of Singapore",
+    "type": "port",
+    "country": "Singapore",
+    "city": "Singapore",
+    "latitude": 1.2644,
+    "longitude": 103.8405,
+    "capacity": 320000,
+    "utilization": 91
+  },
+  {
+    "id": "port-006",
+    "name": "Port of Shanghai",
+    "type": "port",
+    "country": "China",
+    "city": "Shanghai",
+    "latitude": 31.2304,
+    "longitude": 121.4737,
+    "capacity": 350000,
+    "utilization": 94
+  },
+  {
+    "id": "port-007",
+    "name": "Port of Los Angeles",
+    "type": "port",
+    "country": "United States",
+    "city": "Los Angeles",
+    "latitude": 33.7405,
+    "longitude": -118.2775,
+    "capacity": 280000,
+    "utilization": 86
+  },
+  {
+    "id": "port-008",
+    "name": "Port of Dubai",
+    "type": "port",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "latitude": 25.0657,
+    "longitude": 55.1713,
+    "capacity": 220000,
+    "utilization": 79
+  }
+]

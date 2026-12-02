@@ -1,0 +1,11 @@
+{
+  "totalSuppliers": 5,
+  "totalFacilities": 5,
+  "activeRoutes": 6,
+  "highRiskSuppliers": 1,
+  "openIncidents": 3,
+  "averageRiskScore": 49,
+  "averageEsgScore": 76,
+  "annualSpend": 5120000,
+  "totalCo2": 273
+}

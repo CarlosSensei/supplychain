@@ -1,0 +1,53 @@
+<div class="toolbar">
+
+  <label>
+    <input
+      type="checkbox"
+      [checked]="filters.showSuppliers()"
+      (change)="filters.showSuppliers.set($any($event.target).checked)"
+    >
+
+    Suppliers
+  </label>
+
+  <label>
+    <input
+      type="checkbox"
+      [checked]="filters.showWarehouses()"
+      (change)="filters.showWarehouses.set($any($event.target).checked)"
+    >
+
+    Warehouses
+  </label>
+
+  <label>
+    <input
+      type="checkbox"
+      [checked]="filters.showPorts()"
+      (change)="filters.showPorts.set($any($event.target).checked)"
+    >
+
+    Ports
+  </label>
+
+  <label>
+    <input
+      type="checkbox"
+      [checked]="filters.showRoutes()"
+      (change)="filters.showRoutes.set($any($event.target).checked)"
+    >
+
+    Routes
+  </label>
+
+  <label>
+    <input
+      type="checkbox"
+      [checked]="filters.showIncidents()"
+      (change)="filters.showIncidents.set($any($event.target).checked)"
+    >
+
+    Incidents
+  </label>
+
+</div>
