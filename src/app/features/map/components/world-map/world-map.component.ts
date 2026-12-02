@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, effect, inject } from '@angular/core';
+import { AfterViewInit, Component, effect, inject, Injector } from '@angular/core';
 import * as maplibregl from 'maplibre-gl';
 import { Feature, FeatureCollection, LineString } from 'geojson';
 import { MapStore } from '../../../../store/map/map.store';
@@ -27,6 +27,7 @@ export class WorldMapComponent implements AfterViewInit {
 
   private readonly mapStore = inject(MapStore);
   private readonly filters = inject(MapFilterStore);
+  private injector = inject(Injector);
 
   ngAfterViewInit(): void {
 
@@ -92,7 +93,7 @@ export class WorldMapComponent implements AfterViewInit {
         showIncidents
       );
 
-    });
+    },{ injector: this.injector });
 
   }
 
